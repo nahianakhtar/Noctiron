@@ -7,8 +7,8 @@
     "qubits": 32,
     "hilbert_dim": 4294967296,
     "shots": 24000,
-    "sample_ms": 10.058,
-    "query_ms": 1.460,
+    "sample_ms": 9.780,
+    "query_ms": 0.551,
     "zz_0_31": 0.995625,
     "zz_15_16": 0.984375,
     "purity_q0": 0.500092,
@@ -16,7 +16,7 @@
   },
   "bell_dimer_32_finance_qubo": {
     "qubits": 32,
-    "sample_ms": 5.404,
+    "sample_ms": 5.898,
     "xx_0_1": 0.995625,
     "yy_0_1": -0.956250,
     "zz_30_31": 0.984375,
@@ -28,7 +28,7 @@
     "qubits": 64,
     "hilbert_dim_sci": "1.8446744e19",
     "shots": 18000,
-    "sample_ms": 13.591,
+    "sample_ms": 12.821,
     "zz_0_63": 0.997500,
     "renyi2_bits": 0.999605
   },
@@ -39,8 +39,8 @@
     "abs_err_hartree": 0.001306
   },
   "dense_cpu_benchmarks": [
-    {"qubits": 12, "amplitudes": 4096, "norm_err": 2.22e-16, "ms": 0.457},
-    {"qubits": 16, "amplitudes": 65536, "norm_err": 2.22e-16, "ms": 0.861},
-    {"qubits": 20, "amplitudes": 1048576, "norm_err": 2.22e-16, "ms": 45.899}
+    {"qubits": 12, "amplitudes": 4096, "norm_err": 2.22e-16, "ms": 0.130},
+    {"qubits": 16, "amplitudes": 65536, "norm_err": 2.22e-16, "ms": 0.598},
+    {"qubits": 20, "amplitudes": 1048576, "norm_err": 2.22e-16, "ms": 34.836}
   ]
 }
