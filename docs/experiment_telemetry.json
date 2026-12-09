@@ -1,0 +1,46 @@
+{
+  "project": "Noctiron",
+  "author": "Nahian Akhtar",
+  "organization": "Subvenyx Systems International",
+  "theory_reference": "Huang, Kueng, Preskill (Caltech, Nature Physics 2020, arXiv:2002.08953)",
+  "ghz_32": {
+    "qubits": 32,
+    "hilbert_dim": 4294967296,
+    "shots": 24000,
+    "sample_ms": 10.058,
+    "query_ms": 1.460,
+    "zz_0_31": 0.995625,
+    "zz_15_16": 0.984375,
+    "purity_q0": 0.500092,
+    "renyi2_bits": 0.999734
+  },
+  "bell_dimer_32_finance_qubo": {
+    "qubits": 32,
+    "sample_ms": 5.404,
+    "xx_0_1": 0.995625,
+    "yy_0_1": -0.956250,
+    "zz_30_31": 0.984375,
+    "qubo_portfolio_risk_exact": -1.0,
+    "qubo_portfolio_risk_shadow": -0.991055,
+    "qubo_abs_err": 0.008945
+  },
+  "ghz_64_scaling": {
+    "qubits": 64,
+    "hilbert_dim_sci": "1.8446744e19",
+    "shots": 18000,
+    "sample_ms": 13.591,
+    "zz_0_63": 0.997500,
+    "renyi2_bits": 0.999605
+  },
+  "pharma_h2_vqe": {
+    "molecule": "H2 (0.735 A, STO-3G Bravyi-Kitaev)",
+    "exact_energy_hartree": -1.184121,
+    "shadow_energy_hartree": -1.182814,
+    "abs_err_hartree": 0.001306
+  },
+  "dense_cpu_benchmarks": [
+    {"qubits": 12, "amplitudes": 4096, "norm_err": 2.22e-16, "ms": 0.457},
+    {"qubits": 16, "amplitudes": 65536, "norm_err": 2.22e-16, "ms": 0.861},
+    {"qubits": 20, "amplitudes": 1048576, "norm_err": 2.22e-16, "ms": 45.899}
+  ]
+}

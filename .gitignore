@@ -1,0 +1,5 @@
+target/
+state/
+shadowforge_q32
+shadow_gpu
+*.sqlite*

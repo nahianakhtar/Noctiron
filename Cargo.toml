@@ -1,0 +1,8 @@
+[package]
+name = "noctiron"
+version = "1.0.0"
+edition = "2021"
+authors = ["Nahian Akhtar <ceo@subvenyx.com>"]
+description = "Workstation 32 to 64 Qubit Classical Shadow and Entanglement Engine"
+repository = "https://github.com/nahianakhtar/Noctiron"
+license = "Apache-2.0"

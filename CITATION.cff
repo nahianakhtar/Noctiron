@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use Noctiron in research, benchmarks, or production software, please cite it as below."
+type: software
+title: "Noctiron: Workstation 32 to 64 Qubit Classical Shadow and Entanglement Engine"
+version: 1.0.0
+date-released: "2026-12-08"
+license: Apache-2.0
+url: "https://subvenyx.com/notes/Noctiron.html"
+repository-code: "https://github.com/nahianakhtar/Noctiron"
+authors:
+  - family-names: "Akhtar"
+    given-names: "Nahian"
+    affiliation: "Subvenyx Systems International"
+    email: "ceo@subvenyx.com"
